@@ -101,28 +101,6 @@ const Hero = () => {
               Available for opportunities
             </div>
           </div>
-
-          {/* Right Side - Profile Image Placeholder */}
-          <div className="hidden lg:block">
-            <div className="relative">
-              {/* Profile Image Placeholder */}
-              <div className="w-96 h-96 mx-auto bg-backgroundTertiary border-2 border-dashed border-border rounded-2xl flex items-center justify-center">
-                <div className="text-center space-y-4">
-                  <div className="w-24 h-24 bg-primary/10 rounded-full mx-auto flex items-center justify-center">
-                    <div className="w-12 h-12 bg-primary/20 rounded-full"></div>
-                  </div>
-                  <div className="space-y-2">
-                    <p className="text-textMuted font-medium">Profile Image</p>
-                    <p className="text-textMuted text-sm">Add your professional photo here</p>
-                  </div>
-                </div>
-              </div>
-              
-              {/* Decorative elements */}
-              <div className="absolute -top-4 -right-4 w-8 h-8 bg-primary rounded-full opacity-20"></div>
-              <div className="absolute -bottom-4 -left-4 w-12 h-12 bg-primary rounded-full opacity-10"></div>
-            </div>
-          </div>
         </div>
 
         {/* Scroll indicator */}
