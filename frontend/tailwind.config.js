@@ -14,7 +14,12 @@ module.exports = {
   		},
   		colors: {
   			background: 'hsl(var(--background))',
+  			backgroundSecondary: 'hsl(var(--backgroundSecondary))',
+  			backgroundTertiary: 'hsl(var(--backgroundTertiary))',
   			foreground: 'hsl(var(--foreground))',
+  			text: 'hsl(var(--foreground))',
+  			textSecondary: 'hsl(var(--textSecondary))',
+  			textMuted: 'hsl(var(--textMuted))',
   			card: {
   				DEFAULT: 'hsl(var(--card))',
   				foreground: 'hsl(var(--card-foreground))'
@@ -27,6 +32,7 @@ module.exports = {
   				DEFAULT: 'hsl(var(--primary))',
   				foreground: 'hsl(var(--primary-foreground))'
   			},
+  			primaryHover: 'hsl(var(--primaryHover))',
   			secondary: {
   				DEFAULT: 'hsl(var(--secondary))',
   				foreground: 'hsl(var(--secondary-foreground))'
@@ -46,6 +52,7 @@ module.exports = {
   			border: 'hsl(var(--border))',
   			input: 'hsl(var(--input))',
   			ring: 'hsl(var(--ring))',
+  			glass: 'hsla(var(--glass))',
   			chart: {
   				'1': 'hsl(var(--chart-1))',
   				'2': 'hsl(var(--chart-2))',
