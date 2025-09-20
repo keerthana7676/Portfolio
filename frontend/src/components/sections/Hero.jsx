@@ -49,9 +49,8 @@ const Hero = () => {
           {/* Left Content */}
           <div className="space-y-8">
             <div className="space-y-4">
-              <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
-                <span className="text-text">{siteConfig.name.split(' ')[0]} </span>
-                <span className="text-primary">{siteConfig.name.split(' ')[1]}</span>
+              <h1 className="text-5xl lg:text-7xl font-bold leading-tight text-text">
+                {siteConfig.name}
               </h1>
               
               <h2 className="text-xl lg:text-2xl text-primary font-semibold">
