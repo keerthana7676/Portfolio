@@ -50,8 +50,7 @@ const Hero = () => {
           <div className="space-y-8">
             <div className="space-y-4">
               <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
-                <span className="text-text">{siteConfig.name.split(' ')[0]}</span>
-                <br />
+                <span className="text-text">{siteConfig.name.split(' ')[0]} </span>
                 <span className="text-primary">{siteConfig.name.split(' ')[1]}</span>
               </h1>
               
