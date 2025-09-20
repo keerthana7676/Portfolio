@@ -93,22 +93,20 @@ const Education = () => {
           </div>
         </div>
 
-        {/* Academic Summary */}
+        {/* Academic Highlights */}
         <Card glass={true} className="p-8">
           <div className="grid md:grid-cols-3 gap-8 text-center">
             <div className="space-y-2">
-              <div className="text-3xl font-bold text-primary">{content.education.length}</div>
-              <div className="text-textSecondary">Degrees Completed/Pursuing</div>
+              <div className="text-3xl font-bold text-primary">MCA</div>
+              <div className="text-textSecondary">Master's Degree</div>
             </div>
             <div className="space-y-2">
               <div className="text-3xl font-bold text-primary">8.23</div>
-              <div className="text-textSecondary">Average CGPA</div>
+              <div className="text-textSecondary">Highest CGPA</div>
             </div>
             <div className="space-y-2">
-              <div className="text-3xl font-bold text-primary">
-                {new Date().getFullYear() - 2020}+
-              </div>
-              <div className="text-textSecondary">Years of Study</div>
+              <div className="text-3xl font-bold text-primary">2025</div>
+              <div className="text-textSecondary">Graduate Year</div>
             </div>
           </div>
         </Card>
