@@ -83,7 +83,7 @@ export const content = {
   projects: [
     {
       id: 1,
-      title: "Offline Voice Assistant for Visually Impaired",
+      title: "VoxSight - Offline Voice Assistant for Visually Impaired",
       shortDescription: "Real-time voice assistant with offline object detection for accessibility",
       techStack: ["Kotlin", "Java", "YOLOv11", "Android Studio"],
       highlights: [
