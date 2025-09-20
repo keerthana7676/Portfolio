@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Send, Linkedin, ExternalLink } from 'lucide-react';
+import { Mail, MapPin, Send, Linkedin, ExternalLink } from 'lucide-react';
 import { siteConfig } from '../../config/siteConfig';
 import { mockApi } from '../../data/mockData';
 import { useToast } from '../../hooks/use-toast';
