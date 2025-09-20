@@ -1,5 +1,5 @@
 import React from 'react';
-import { Heart, Mail, Phone, MapPin, Linkedin, ExternalLink } from 'lucide-react';
+import { Heart, Mail, MapPin, Linkedin, ExternalLink } from 'lucide-react';
 import { siteConfig } from '../../config/siteConfig';
 
 const Footer = () => {
