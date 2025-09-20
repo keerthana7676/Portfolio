@@ -49,12 +49,7 @@ const Footer = () => {
           <div className="lg:col-span-2 space-y-6">
             <div className="space-y-4">
               <h3 className="text-2xl font-bold text-text">
-                {siteConfig.name.split(' ').map((word, index) => (
-                  <span key={index} className={index === 1 ? 'text-primary' : ''}>
-                    {word}
-                    {index === 0 && ' '}
-                  </span>
-                ))}
+                {siteConfig.name}
               </h3>
               <p className="text-textSecondary leading-relaxed max-w-md">
                 {siteConfig.role}
