@@ -4,6 +4,7 @@ import { sectionsConfig } from '../config/siteConfig';
 // Import all section components
 import Navigation from './common/Navigation';
 import Footer from './common/Footer';
+import EditGuide from './EditGuide';
 import Hero from './sections/Hero';
 import About from './sections/About';
 import Skills from './sections/Skills';
@@ -41,6 +42,7 @@ const Portfolio = () => {
       </main>
       
       <Footer />
+      <EditGuide />
     </div>
   );
 };
