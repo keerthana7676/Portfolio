@@ -11,7 +11,7 @@ export const content = {
       {
         category: "Programming Languages",
         items: [
-          { name: "Python", level: "Advanced" },
+          { name: "Python", level: "Intermediate" },
           { name: "Java", level: "Intermediate" },
           { name: "C", level: "Intermediate" }
         ]
