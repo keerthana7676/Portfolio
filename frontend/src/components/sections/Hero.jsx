@@ -75,12 +75,6 @@ const Hero = () => {
                   {siteConfig.email}
                 </a>
               </div>
-              <div className="flex items-center gap-2">
-                <Phone size={16} />
-                <a href={`tel:${siteConfig.phone}`} className="text-sm hover:text-primary transition-colors">
-                  {siteConfig.phone}
-                </a>
-              </div>
             </div>
 
             {/* CTA Button */}
