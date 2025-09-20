@@ -28,7 +28,7 @@ export const content = {
       {
         category: "Databases",
         items: [
-          { name: "MongoDB", level: "Advanced" },
+          { name: "MongoDB", level: "Intermediate" },
           { name: "MySQL", level: "Intermediate" },
           { name: "SQLite", level: "Intermediate" }
         ]
