@@ -45,8 +45,8 @@ const Hero = () => {
       </div>
 
       <div className="relative z-10 w-full">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
-          {/* Left Content */}
+        <div className="max-w-4xl mx-auto text-center">
+          {/* Content */}
           <div className="space-y-8">
             <div className="space-y-4">
               <h1 className="text-5xl lg:text-7xl font-bold leading-tight text-text">
