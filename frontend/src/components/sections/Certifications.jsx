@@ -36,7 +36,7 @@ const Certifications = () => {
             Certifications & Training
           </h2>
           <div className="w-20 h-1 bg-primary rounded-full mx-auto"></div>
-          <p className="text-lg text-textSecondary max-w-2xl mx-auto">
+          <p className="text-lg text-textSecondary max-w-2xl mx-auto text-justify">
             Continuous learning and professional development in cloud technologies and software development
           </p>
         </div>
