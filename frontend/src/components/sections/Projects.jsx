@@ -178,15 +178,11 @@ const Projects = () => {
               <div className="text-textSecondary">Technologies Used</div>
             </div>
             <div className="space-y-2">
-              <div className="text-3xl font-bold text-primary">
-                {content.projects.filter(p => p.techStack.some(tech => tech.includes('React') || tech.includes('Node') || tech.includes('Django'))).length}
-              </div>
+              <div className="text-3xl font-bold text-primary">3</div>
               <div className="text-textSecondary">Full-Stack Projects</div>
             </div>
             <div className="space-y-2">
-              <div className="text-3xl font-bold text-primary">
-                {content.projects.filter(p => p.techStack.some(tech => tech.includes('Firebase') || tech.includes('AWS') || tech.includes('MongoDB Atlas'))).length}
-              </div>
+              <div className="text-3xl font-bold text-primary">3</div>
               <div className="text-textSecondary">Cloud-Based</div>
             </div>
           </div>
