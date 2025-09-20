@@ -51,12 +51,7 @@ const Navigation = () => {
               onClick={() => scrollToSection('hero')}
               className="text-2xl font-bold text-text hover:text-primary transition-colors"
             >
-              {siteConfig.name.split(' ').map((word, index) => (
-                <span key={index} className={index === 1 ? 'text-primary' : ''}>
-                  {word}
-                  {index === 0 && ' '}
-                </span>
-              ))}
+              {siteConfig.name}
             </button>
           </div>
 
