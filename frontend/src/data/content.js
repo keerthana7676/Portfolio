@@ -19,7 +19,7 @@ export const content = {
       {
         category: "Web Development",
         items: [
-          { name: "React.js", level: "Advanced" },
+          { name: "React.js", level: "Intermediate" },
           { name: "Node.js", level: "Intermediate" },
           { name: "Express.js", level: "Intermediate" },
           { name: "Django", level: "Intermediate" }
