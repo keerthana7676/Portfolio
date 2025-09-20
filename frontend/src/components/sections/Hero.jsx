@@ -57,7 +57,7 @@ const Hero = () => {
                 {siteConfig.role}
               </h2>
               
-              <p className="text-lg text-textSecondary leading-relaxed max-w-2xl">
+              <p className="text-lg text-textSecondary leading-relaxed max-w-2xl text-justify">
                 {siteConfig.tagline}
               </p>
             </div>
