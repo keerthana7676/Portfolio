@@ -130,20 +130,6 @@ const Contact = () => {
                 </Card>
               ))}
             </div>
-
-            {/* Quick Stats */}
-            <Card glass={true} className="p-6">
-              <div className="grid grid-cols-2 gap-4 text-center">
-                <div className="space-y-1">
-                  <div className="text-2xl font-bold text-primary">24h</div>
-                  <div className="text-textSecondary text-sm">Response Time</div>
-                </div>
-                <div className="space-y-1">
-                  <div className="text-2xl font-bold text-primary">100%</div>
-                  <div className="text-textSecondary text-sm">Client Satisfaction</div>
-                </div>
-              </div>
-            </Card>
           </div>
 
           {/* Contact Form */}
