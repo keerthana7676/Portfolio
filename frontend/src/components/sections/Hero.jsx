@@ -77,7 +77,7 @@ const Hero = () => {
             </div>
 
             {/* CTA Button */}
-            <div className="flex gap-4">
+            <div className="flex justify-center gap-4">
               <button
                 onClick={handleResumeDownload}
                 className="inline-flex items-center gap-2 bg-primary text-background px-8 py-4 rounded-xl font-semibold text-lg hover:bg-primaryHover transform hover:-translate-y-1 transition-all duration-300 shadow-lg hover:shadow-primary/25"
