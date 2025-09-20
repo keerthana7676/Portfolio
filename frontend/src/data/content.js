@@ -45,8 +45,8 @@ export const content = {
       {
         category: "Tools & Technologies",
         items: [
-          { name: "GitHub", level: "Advanced" },
-          { name: "VS Code", level: "Advanced" },
+          { name: "GitHub", level: "Intermediate" },
+          { name: "VS Code", level: "Intermediate" },
           { name: "PyCharm", level: "Intermediate" },
           { name: "Linux", level: "Familiar" }
         ]
