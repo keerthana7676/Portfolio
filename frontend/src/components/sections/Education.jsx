@@ -25,7 +25,7 @@ const Education = () => {
             Education & Academic Journey
           </h2>
           <div className="w-20 h-1 bg-primary rounded-full mx-auto"></div>
-          <p className="text-lg text-textSecondary max-w-2xl mx-auto">
+          <p className="text-lg text-textSecondary max-w-2xl mx-auto text-justify">
             Building a strong foundation in computer science and applications
           </p>
         </div>
