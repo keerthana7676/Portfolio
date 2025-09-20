@@ -36,7 +36,7 @@ export const content = {
       {
         category: "Cloud & Mobile",
         items: [
-          { name: "AWS", level: "Advanced" },
+          { name: "AWS", level: "Intermediate" },
           { name: "Firebase", level: "Intermediate" },
           { name: "Android Studio", level: "Intermediate" },
           { name: "MongoDB Atlas", level: "Intermediate" }
