@@ -35,7 +35,7 @@ const About = () => {
             <div className="w-20 h-1 bg-primary rounded-full"></div>
           </div>
           
-          <p className="text-lg text-textSecondary leading-relaxed">
+          <p className="text-lg text-textSecondary leading-relaxed text-justify">
             {content.about.summary}
           </p>
 
