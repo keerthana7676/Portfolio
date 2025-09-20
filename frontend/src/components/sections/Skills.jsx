@@ -25,7 +25,7 @@ const Skills = () => {
         {/* Header */}
         <div className="text-center space-y-4">
           <h2 className="text-4xl lg:text-5xl font-bold text-text">
-            Technical <span className="text-primary">Skills</span>
+            Technical Skills
           </h2>
           <div className="w-20 h-1 bg-primary rounded-full mx-auto"></div>
           <p className="text-lg text-textSecondary max-w-2xl mx-auto">
