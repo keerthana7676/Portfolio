@@ -97,20 +97,16 @@ const Certifications = () => {
         <Card glass={true} className="p-8">
           <div className="grid md:grid-cols-3 gap-8 text-center">
             <div className="space-y-2">
-              <div className="text-3xl font-bold text-primary">{content.certifications.length}</div>
-              <div className="text-textSecondary">Total Certifications</div>
+              <div className="text-3xl font-bold text-primary">3</div>
+              <div className="text-textSecondary">Professional Certifications</div>
             </div>
             <div className="space-y-2">
-              <div className="text-3xl font-bold text-primary">
-                {content.certifications.filter(cert => cert.status === 'Active').length}
-              </div>
-              <div className="text-textSecondary">Active Certifications</div>
+              <div className="text-3xl font-bold text-primary">1</div>
+              <div className="text-textSecondary">AWS Cloud Certifications</div>
             </div>
             <div className="space-y-2">
-              <div className="text-3xl font-bold text-primary">
-                {content.certifications.filter(cert => cert.issuer.includes('AWS')).length}
-              </div>
-              <div className="text-textSecondary">AWS Certifications</div>
+              <div className="text-3xl font-bold text-primary">2026</div>
+              <div className="text-textSecondary">AWS Cert Valid Till</div>
             </div>
           </div>
         </Card>
