@@ -31,20 +31,20 @@ const Education = () => {
         </div>
 
         {/* Education Timeline */}
-        <div className="relative">
+        <div className="relative max-w-4xl mx-auto">
           {/* Timeline line */}
-          <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-border md:transform md:-translate-x-px"></div>
+          <div className="absolute left-4 top-0 bottom-0 w-px bg-border"></div>
 
           <div className="space-y-12">
             {content.education.map((edu, index) => (
-              <div key={index} className={`relative flex items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
+              <div key={index} className="relative flex items-center">
                 {/* Timeline dot */}
-                <div className="absolute left-4 md:left-1/2 w-8 h-8 bg-primary rounded-full border-4 border-background transform md:-translate-x-1/2 flex items-center justify-center z-10">
+                <div className="absolute left-4 w-8 h-8 bg-primary rounded-full border-4 border-background transform -translate-x-1/2 flex items-center justify-center z-10">
                   <GraduationCap className="w-4 h-4 text-background" />
                 </div>
 
                 {/* Content */}
-                <div className={`flex-1 ml-16 md:ml-0 ${index % 2 === 0 ? 'md:pr-12' : 'md:pl-12'}`}>
+                <div className="flex-1 ml-16">
                   <Card className="space-y-6" hover={true}>
                     {/* Education Header */}
                     <div className="flex items-start justify-between">
