@@ -30,7 +30,7 @@ const About = () => {
         <div className="space-y-8">
           <div className="space-y-4">
             <h2 className="text-4xl lg:text-5xl font-bold text-text">
-              About <span className="text-primary">Me</span>
+              About Me
             </h2>
             <div className="w-20 h-1 bg-primary rounded-full"></div>
           </div>
