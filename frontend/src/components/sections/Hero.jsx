@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowDown, Download, MapPin, Mail, Phone } from 'lucide-react';
+import { ArrowDown, Download, MapPin, Mail } from 'lucide-react';
 import { siteConfig } from '../../config/siteConfig';
 import { mockApi } from '../../data/mockData';
 import { useToast } from '../../hooks/use-toast';
