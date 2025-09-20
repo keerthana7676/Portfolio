@@ -73,12 +73,6 @@ const Footer = () => {
                 </a>
               </div>
               <div className="flex items-center gap-3 text-textSecondary">
-                <Phone className="w-4 h-4 text-primary" />
-                <a href={`tel:${siteConfig.phone}`} className="hover:text-primary transition-colors">
-                  {siteConfig.phone}
-                </a>
-              </div>
-              <div className="flex items-center gap-3 text-textSecondary">
                 <MapPin className="w-4 h-4 text-primary" />
                 <span>{siteConfig.location}</span>
               </div>
