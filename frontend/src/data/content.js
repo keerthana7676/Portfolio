@@ -186,7 +186,7 @@ export const content = {
       degree: "MCA (Master of Computer Applications)",
       duration: "Feb 2024 – 2025",
       performance: "CGPA: 7.89/10",
-      status: "Pursuing"
+      status: "Completed"
     },
     {
       institution: "Seshadripuram First Grade College",
