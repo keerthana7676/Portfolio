@@ -69,13 +69,6 @@ const Contact = () => {
       description: "Drop me a line anytime"
     },
     {
-      icon: <Phone className="w-6 h-6" />,
-      label: "Phone",
-      value: siteConfig.phone,
-      href: `tel:${siteConfig.phone}`,
-      description: "Call for immediate response"
-    },
-    {
       icon: <MapPin className="w-6 h-6" />,
       label: "Location",
       value: siteConfig.location.split(',')[0] + ', ' + siteConfig.location.split(',')[1],
