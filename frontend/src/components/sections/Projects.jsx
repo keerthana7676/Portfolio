@@ -97,7 +97,7 @@ const Projects = () => {
             Featured Projects
           </h2>
           <div className="w-20 h-1 bg-primary rounded-full mx-auto"></div>
-          <p className="text-lg text-textSecondary max-w-2xl mx-auto">
+          <p className="text-lg text-textSecondary max-w-2xl mx-auto text-justify">
             A showcase of innovative solutions built with modern technologies and best practices
           </p>
         </div>
